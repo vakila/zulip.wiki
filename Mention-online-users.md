@@ -6,7 +6,7 @@
 
 * This will later be generalized to the [[Mention group]] feature
 
-* Related files:
+* Related files (possibly not a comprehensive list):
   * Backend:
     * `zerver/lib/mention.py`
     * `zerver/lib/event_queue.py`
@@ -15,6 +15,9 @@
   * Frontend:
     * `zerver/static/js/echo.js`
     * `zerver/static/js/message_store.js`
+  * Testing:
+    * `zerver/test_messages.py` > `[438] test_message_mentions`
+    * `zerver/tests/frontend/node/echo.js` > `[104] test_marked`, `[176] test_message_flags`
 
 ## Log ##
 
