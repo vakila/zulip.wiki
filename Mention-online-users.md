@@ -2,6 +2,11 @@
 
 **Use case:** Time-sensitive messages only relevant to users who are currently online and therefore can see it immediately, e.g. "`@online` Meeting in Hopper right now!" 
 
+## Questions ##
+
+* `Recipient` types (in `models.py`; relates to `actions.py` > `do_send_messages()`, etc)
+  * What is a `HUDDLE`?
+
 ## Notes ##
 
 * This will later be generalized to the [[Mention group]] feature
