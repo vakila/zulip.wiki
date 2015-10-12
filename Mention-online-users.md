@@ -11,7 +11,7 @@
     * `zerver/lib/mention.py`
     * `zerver/lib/event_queue.py`
     * `zerver/lib/actions.py` > 
-    * `zerver/lib/bugdown/__init__.py` > `UserMentionPattern`
+    * `zerver/lib/bugdown/__init__.py` > `[785] UserMentionPattern`
   * Frontend:
     * `zerver/static/js/echo.js`
     * `zerver/static/js/message_store.js`
