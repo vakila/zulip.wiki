@@ -18,10 +18,14 @@
   * Testing:
     * `zerver/test_messages.py` > `[438] test_message_mentions`
     * `zerver/tests/frontend/node/echo.js` > `[104] test_marked`, `[176] test_message_flags`
+    * `zerver/test_bugdown.py` maybe?
 
 ## Log ##
 
 __2015-10-12__
 * Create branch `mention-online-users`
 * Identify related files (see above)
+* Start marking things to change in:
+  * `bugdown/__init__.py`
+  * `mention.py`
   
