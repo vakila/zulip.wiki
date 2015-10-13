@@ -41,4 +41,12 @@ __2015-10-12__
 * Start marking things to change in:
   * `bugdown/__init__.py`
   * `mention.py`
+
+__2015-10-13__
+* Get specific pointers from Tim:
+  * main logic that needs to be changed is in `process_message_event()` in `event_queue.py`
+  * `active` users are just those who have active accounts - has nothing to do with online
+  * `presences` are those who have e.g. moved their mouse recently in a browser window
+  * `idle` users (`event_queue.py` > `[529] receiver_is_idle()`) are those who don't have open event queues (e.g. browser window open) and should receive offline notifications if @-mentioned or PMed
+* Add `user_mention_matches_online(mention)` to `message.py`
   
