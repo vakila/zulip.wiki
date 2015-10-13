@@ -47,4 +47,6 @@ __2015-10-13__
   * `presences` are those who have e.g. moved their mouse recently in a browser window
   * `idle` users (`event_queue.py` > `[529] receiver_is_idle()`) are those who don't have open event queues (e.g. browser window open) and should receive offline notifications if @-mentioned or PMed
 * Add `user_mention_matches_online(mention)` to `message.py`
+* Add `.mentions_online` property to `Message` in `models.py`
+* Add logic to set the `mentions_online` property in `bugdown/__init__.py`
   
