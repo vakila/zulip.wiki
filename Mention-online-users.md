@@ -16,7 +16,8 @@
 * HTML for `@` mentions:
     ~~~
     <span class="user-mention user-mention-me" data-user-email="*">@all</span>
-    <span class="user-mention" data-user-email="anjanas@email.com">@Anjana Sofia Vakil (F2'15)</span>
+    <span class="user-mention user-mention-me" data-user-email="me@gmail.com">@Anjana Sofia Vakil (F2'15)</span>
+    <span class="user-mention" data-user-email="someperson@email.com">@Some Other Person (F2'15)</span>
     ~~~
 * Related files (possibly not a comprehensive list):
   * Backend:
