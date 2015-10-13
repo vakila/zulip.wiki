@@ -56,4 +56,6 @@ __2015-10-13__
 TODO:
 
 * Change logic in `process_messaging_event` in `event_queue.py`
+* Get rid of `online is not subscribed to this stream` warning in frontend
+* Get `@online` to highlight like other `@` mentions
   
