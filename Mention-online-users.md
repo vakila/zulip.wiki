@@ -11,6 +11,11 @@
 
 * This will later be generalized to the [[Mention group]] feature
 
+* Main logic that needs to be changed is in `process_message_event()` in `event_queue.py`
+* User statuses:
+  * `active` users are just those who have active accounts - has nothing to do with online
+  * `presences` are those who have e.g. moved their mouse recently in a browser window
+  * `idle` users (`event_queue.py` > `[529] receiver_is_idle()`) are those who don't have open event queues (e.g. browser window open) and should receive offline notifications if @-mentioned or PMed
 * HTML for `@` mentions:
     ~~~
     <span class="user-mention user-mention-me" data-user-email="*">@all</span>
@@ -41,11 +46,7 @@ __2015-10-12__
   * `mention.py`
 
 __2015-10-13__
-* Get specific pointers from Tim:
-  * main logic that needs to be changed is in `process_message_event()` in `event_queue.py`
-  * `active` users are just those who have active accounts - has nothing to do with online
-  * `presences` are those who have e.g. moved their mouse recently in a browser window
-  * `idle` users (`event_queue.py` > `[529] receiver_is_idle()`) are those who don't have open event queues (e.g. browser window open) and should receive offline notifications if @-mentioned or PMed
+* Get specific pointers from Tim (see Notes)
 * In `models.py`:
   * Add `.mentions_online` property to `Message` 
   * Add `'online_mentioned'` flag field in `UserMessage` in 
