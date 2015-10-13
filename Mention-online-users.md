@@ -55,6 +55,8 @@ __2015-10-13__
 * In `./static/js/composebox_typeahead.js`: 
   * [247 ff] Add `online_item` alongside `all_item` and `everyone_item` 
   * [282] Add `online` alongside `all` and `everyone` to prevent it being considered a user mention ( Gets rid of "online is not subscribed to this stream" warning in frontend)
+* In `./static/js/message_store.js`:
+  * [99] Add `online_mentioned` to set `message.mentioned` flag
 
 TODO:
 
