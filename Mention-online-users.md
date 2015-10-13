@@ -4,7 +4,6 @@
 
 ## Questions ##
 
-* What does the `user-mention-me` class in the HTML do?
 * Difference btwn `Message` and `UserMessage`?
 * `actions.py`: What are `message['active_recipients']` (459), `user_presences` and `presences` (503 ff.)?
 * `Recipient` types (in `models.py`; relates to `actions.py` > `do_send_messages()`, etc): What is a `HUDDLE`? Seems like it's grouped with `PERSONAL` in some place(s), `STREAM` in others
