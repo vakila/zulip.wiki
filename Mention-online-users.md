@@ -54,11 +54,10 @@ __2015-10-13__
 * In `actions.py`: Set `'online_mentioned'` flag
 * In `./static/js/composebox_typeahead.js`: 
   * [247 ff] Add `online_item` alongside `all_item` and `everyone_item` 
-  * [282] Add `online` alongside `all` and `everyone` to prevent it being considered a user mention
+  * [282] Add `online` alongside `all` and `everyone` to prevent it being considered a user mention ( Gets rid of "online is not subscribed to this stream" warning in frontend)
 
 TODO:
 
 * Change logic in `process_messaging_event` in `event_queue.py`
-* Get rid of `online is not subscribed to this stream` warning in frontend
 * Get `@online` to highlight like other `@` mentions
   
