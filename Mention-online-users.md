@@ -51,6 +51,7 @@ __2015-10-13__
 * Add logic to set the `mentions_online` property in `bugdown/__init__.py`
 * Add `'online_mentioned'` flag field in `UserMessage` in `models.py`
 * Set `'online_mentioned'` flag in `actions.py`
+* Add `online_item` alongside `all_item` and `everyone_item` in `./static/js/composebox_typeahead.js [247]` 
 
 TODO:
 
