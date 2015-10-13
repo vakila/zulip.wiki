@@ -50,4 +50,8 @@ __2015-10-13__
 * Add `.mentions_online` property to `Message` in `models.py`
 * Add logic to set the `mentions_online` property in `bugdown/__init__.py`
 * Add `'online_mentioned'` flag field in `UserMessage` in `models.py`
+
+TODO:
+* Set `'online_mentioned'` flag (in `actions.py`?)
+* Change logic in `process_messaging_event` in `event_queue.py`
   
