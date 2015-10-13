@@ -62,5 +62,6 @@ TODO:
 
 * Change logic in `process_messaging_event` in `event_queue.py`
 * Get `@online` to highlight like other `@` mentions
-  * Currently the `@online` mention isn't being wrapped in the `<span class="user-mention" data-user-email="*">` tag that `@all` is
+  * Currently the `@online` mention isn't being wrapped in the `<span class="user-mention" data-user-email="*">` tag that `@all` is 
+  * Looks like this is done in `echo.js`?
   
