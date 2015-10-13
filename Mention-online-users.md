@@ -46,12 +46,15 @@ __2015-10-13__
   * `active` users are just those who have active accounts - has nothing to do with online
   * `presences` are those who have e.g. moved their mouse recently in a browser window
   * `idle` users (`event_queue.py` > `[529] receiver_is_idle()`) are those who don't have open event queues (e.g. browser window open) and should receive offline notifications if @-mentioned or PMed
-* Add `user_mention_matches_online(mention)` to `message.py`
-* Add `.mentions_online` property to `Message` in `models.py`
-* Add logic to set the `mentions_online` property in `bugdown/__init__.py`
-* Add `'online_mentioned'` flag field in `UserMessage` in `models.py`
-* Set `'online_mentioned'` flag in `actions.py`
-* Add `online_item` alongside `all_item` and `everyone_item` in `./static/js/composebox_typeahead.js [247]` 
+* In `models.py`:
+  * Add `.mentions_online` property to `Message` 
+  * Add `'online_mentioned'` flag field in `UserMessage` in 
+* In `message.py`: Add `user_mention_matches_online(mention)`
+* In `bugdown/__init__.py`: Add logic to set the `mentions_online` property 
+* In `actions.py`: Set `'online_mentioned'` flag
+* In `./static/js/composebox_typeahead.js`: 
+  * [247 ff] Add `online_item` alongside `all_item` and `everyone_item` 
+  * [282] Add `online` alongside `all` and `everyone` to prevent it being considered a user mention
 
 TODO:
 
