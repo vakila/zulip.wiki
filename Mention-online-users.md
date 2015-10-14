@@ -67,6 +67,8 @@ __2015-10-14__
   * [319] Add `username === 'online'` alongside `'all'` and `'everyone'` to convert `@**online**` to `<span ...>@online</span>`
 * In `message_list_view.js`:
   * 
+* In `event_queue.py`:
+  * [608, 614] Add `and not online_mentioned` as a requirement for sending push notifications (so that it won't message idle users if `online_mentioned` is `True`
 
 TODO:
 
