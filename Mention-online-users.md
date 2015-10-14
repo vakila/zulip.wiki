@@ -61,6 +61,8 @@ __2015-10-13__
   * [99] Add `online_mentioned` to set `message.mentioned` flag
 
 __2015-10-14__
+* In `./static/js/message_store.js`:
+  * [239] Add `online_mentioned` to set `message.mentioned` flag when a message is edited
 
 
 TODO:
