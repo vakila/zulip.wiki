@@ -65,10 +65,10 @@ __2015-10-14__
   * [239] Add `online_mentioned` to set `message.mentioned` flag when a message is edited
 * In `echo.js`:
   * [319] Add `username === 'online'` alongside `'all'` and `'everyone'` to convert `@**online**` to `<span ...>@online</span>`
-* In `message_list_view.js`:
-  * 
 * In `event_queue.py`:
   * [608, 614] Add `and not online_mentioned` as a requirement for sending push notifications (so that it won't message idle users if `online_mentioned` is `True`
+* In `tests/frontend/node/composebox_typeahead.js`:
+  * [42] Modify `test_begins_typeahead` to account for the new `@online` suggestion
 
 TODO:
 
