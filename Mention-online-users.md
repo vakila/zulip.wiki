@@ -78,7 +78,9 @@ __2015-10-14__
   * [x] `composebox_typeahead.js` 252, 287
   * [x] `echo.js` 319
   * [x] `zerver/tests/frontend/node/composebox_typeahead.js` 43
-* Remove `console.log`s from `echo.js` and `message_list_view.js`
+* Remove debug statements:
+  * `console.log`s from `echo.js` and `message_list_view.js`
+  * `print` and comments from `event_queue.py`
 
 
 TODO:
