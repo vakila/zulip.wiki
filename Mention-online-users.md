@@ -63,6 +63,8 @@ __2015-10-13__
 __2015-10-14__
 * In `./static/js/message_store.js`:
   * [239] Add `online_mentioned` to set `message.mentioned` flag when a message is edited
+* In `echo.js`:
+  * [319] Add `username === 'online'` alongside `'all'` and `'everyone'` to convert `@**online**` to `<span ...>@online</span>`
 
 
 TODO:
