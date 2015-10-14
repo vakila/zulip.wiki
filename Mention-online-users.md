@@ -70,9 +70,13 @@ __2015-10-14__
   * [608, 614] Add `and not online_mentioned` as a requirement for sending push notifications (so that it won't message idle users if `online_mentioned` is `True`
 * In `tests/frontend/node/composebox_typeahead.js`:
   * [42] Modify `test_begins_typeahead` to account for the new `@online` suggestion (tests now passing)
+  * [] Account for `@here`
 * In `echo.js`, `message_list_view.js` (and possibly other places):
   * Added a bunch of `console.log` statements to try to identify where the `<span>` is being deleted
 * With Tim's help, verify that emails do NOT seem to be being sent to offline users when `@online` is used (yay!)
+* Add `@here` option: 
+  * `composebox_typeahead.js` 252: `here_item`
+  * 
 
 
 TODO:
@@ -85,4 +89,7 @@ TODO:
 * Add feature description to `templates/zerver/features.html (62-63)` (?)
 * Add `@here` option
   * [x] `mention.py`
+  * [x] `composebox_typeahead.js`
+  * [ ] `echo.js`[319]
   * [ ] `zerver/tests/frontend/node/composebox_typeahead.js`
+
