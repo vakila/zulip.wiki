@@ -70,8 +70,11 @@ __2015-10-14__
   * [608, 614] Add `and not online_mentioned` as a requirement for sending push notifications (so that it won't message idle users if `online_mentioned` is `True`
 * In `tests/frontend/node/composebox_typeahead.js`:
   * [42] Modify `test_begins_typeahead` to account for the new `@online` suggestion (tests now passing)
-* In `echo.js` (and possibly other places):
+* In `echo.js`, `message_list_view.js` (and possibly other places):
   * Added a bunch of `console.log` statements to try to identify where the `<span>` is being deleted
+* In `static/templates/single_message.handlebars`:
+  * Added `"DEFINITELY-CONTENT"` div for debugging this stupid span thing
+
 
 TODO:
 
