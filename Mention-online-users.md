@@ -72,7 +72,7 @@ __2015-10-14__
   * [42] Modify `test_begins_typeahead` to account for the new `@online` suggestion (tests now passing)
 * In `echo.js`, `message_list_view.js` (and possibly other places):
   * Added a bunch of `console.log` statements to try to identify where the `<span>` is being deleted
-* With Tim's help, verify that emails do NOT seem to be being sent to offline users when `@online` is used (yay!)
+* With Tim's help, verify that emails do NOT seem to be being sent to offline users when `@online` is used (yay!) - when an email is sent, it prints to the python console, so the (lack of) emails in the console is the confirmation
 * Add `@here` option
   * [x] `mention.py`
   * [x] `composebox_typeahead.js` 252, 287
@@ -85,7 +85,7 @@ __2015-10-14__
 
 TODO:
 
-* How can I be sure that push/email notifications aren't being sent to other users?
+* Formal test that push/email notifications aren't being sent to other users?
 * Currently the `@online` mention isn't being wrapped in the `<span class="user-mention" data-user-email="*">` tag that `@all` is
   * The `<span>` is in the `message.content` (`echo.js`), but not getting through to the actual HTML - why?
   * The `user-mention-me` class isn't being added (`message_list_view.js [340ff]`)
