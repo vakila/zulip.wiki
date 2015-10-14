@@ -4,6 +4,7 @@
 
 ## Questions ##
 
+* `message_store.js [237]: event.flags.indexOf("wildcard_mentioned")`: what/where is setting the event flags?
 * Difference btwn `Message` and `UserMessage`?
 * `Recipient` types (in `models.py`; relates to `actions.py` > `do_send_messages()`, etc): What is a `HUDDLE`? Seems like it's grouped with `PERSONAL` in some place(s), `STREAM` in others
 
@@ -58,6 +59,9 @@ __2015-10-13__
   * [282] Add `online` alongside `all` and `everyone` to prevent it being considered a user mention ( Gets rid of "online is not subscribed to this stream" warning in frontend)
 * In `./static/js/message_store.js`:
   * [99] Add `online_mentioned` to set `message.mentioned` flag
+
+__2015-10-14__
+
 
 TODO:
 
