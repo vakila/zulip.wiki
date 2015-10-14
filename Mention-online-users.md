@@ -60,6 +60,7 @@ __2015-10-13__
 * In `./static/js/message_store.js`:
   * [99] Add `online_mentioned` to set `message.mentioned` flag
 
+
 __2015-10-14__
 * In `./static/js/message_store.js`:
   * [239] Add `online_mentioned` to set `message.mentioned` flag when a message is edited
@@ -68,7 +69,9 @@ __2015-10-14__
 * In `event_queue.py`:
   * [608, 614] Add `and not online_mentioned` as a requirement for sending push notifications (so that it won't message idle users if `online_mentioned` is `True`
 * In `tests/frontend/node/composebox_typeahead.js`:
-  * [42] Modify `test_begins_typeahead` to account for the new `@online` suggestion
+  * [42] Modify `test_begins_typeahead` to account for the new `@online` suggestion (tests now passing)
+* In `echo.js` (and possibly other places):
+  * Added a bunch of `console.log` statements to try to identify where the `<span>` is being deleted
 
 TODO:
 
