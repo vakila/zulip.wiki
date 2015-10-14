@@ -78,7 +78,7 @@ __2015-10-14__
   * [x] `composebox_typeahead.js` 252, 287
   * [x] `echo.js` 319
   * [x] `zerver/tests/frontend/node/composebox_typeahead.js` 43
-
+* Remove `console.log`s from `echo.js` and `message_list_view.js`
 
 
 TODO:
@@ -88,5 +88,9 @@ TODO:
   * The `<span>` is in the `message.content` (`echo.js`), but not getting through to the actual HTML - why?
   * The `user-mention-me` class isn't being added (`message_list_view.js [340ff]`)
     * it IS being added, then quickly thereafter taken away (you can actually see the green disappear)! See the console debug statements
+  * Use breakpoints instead of console prints:
+    * `static/js/echo.js`: 89, 91, 134, 138, 149
+    * `static/js/message_list_view.js` 330, 483
+
 * Add feature description to `templates/zerver/features.html (62-63)` (?)
 
