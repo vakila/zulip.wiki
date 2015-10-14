@@ -84,5 +84,5 @@ TODO:
     * it IS being added, then quickly thereafter taken away (you can actually see the green disappear)! See the console debug statements
 * Add feature description to `templates/zerver/features.html (62-63)` (?)
 * Add `@here` option
-  * [ ] `mention.py`
+  * [x] `mention.py`
   * [ ] `zerver/tests/frontend/node/composebox_typeahead.js`
