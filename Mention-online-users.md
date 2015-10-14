@@ -18,11 +18,11 @@
   * `presences` are those who have e.g. moved their mouse recently in a browser window
   * `idle` users (`event_queue.py` > `[529] receiver_is_idle()`) are those who don't have open event queues (e.g. browser window open) and should receive offline notifications if @-mentioned or PMed
 * HTML for `@` mentions:
-    ~~~
-    <span class="user-mention user-mention-me" data-user-email="*">@all</span>
-    <span class="user-mention user-mention-me" data-user-email="me@gmail.com">@Anjana Sofia Vakil (F2'15)</span>
-    <span class="user-mention" data-user-email="someperson@email.com">@Some Other Person (F2'15)</span>
-    ~~~
+~~~ 
+<span class="user-mention user-mention-me" data-user-email="*">@all</span>
+<span class="user-mention user-mention-me" data-user-email="me@gmail.com">@Anjana Sofia Vakil (F2'15)</span>
+<span class="user-mention" data-user-email="someperson@email.com">@Some Other Person (F2'15)</span>
+~~~
 * Related files (possibly not a comprehensive list):
   * Backend:
     * `zerver/lib/mention.py`
