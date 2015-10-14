@@ -65,12 +65,13 @@ __2015-10-14__
   * [239] Add `online_mentioned` to set `message.mentioned` flag when a message is edited
 * In `echo.js`:
   * [319] Add `username === 'online'` alongside `'all'` and `'everyone'` to convert `@**online**` to `<span ...>@online</span>`
-
+* In `message_list_view.js`:
+  * 
 
 TODO:
 
 * Change logic in `process_messaging_event` in `event_queue.py`
-* Get `@online` to highlight like other `@` mentions
-  * Currently the `@online` mention isn't being wrapped in the `<span class="user-mention" data-user-email="*">` tag that `@all` is 
-  * Looks like this is done in `echo.js`?
+* Currently the `@online` mention isn't being wrapped in the `<span class="user-mention" data-user-email="*">` tag that `@all` is
+  * The `<span>` is in the `message.content` (`echo.js`), but not getting through to the actual HTML - why?
+  * The `user-mention-me` class isn't being added (`message_list_view.js [340ff]`)
   
