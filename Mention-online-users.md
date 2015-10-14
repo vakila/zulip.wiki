@@ -72,7 +72,7 @@ __2015-10-14__
   * [42] Modify `test_begins_typeahead` to account for the new `@online` suggestion (tests now passing)
 * In `echo.js`, `message_list_view.js` (and possibly other places):
   * Added a bunch of `console.log` statements to try to identify where the `<span>` is being deleted
-
+* With Tim's help, verify that emails do NOT seem to be being sent to offline users when `@online` is used (yay!)
 
 
 TODO:
