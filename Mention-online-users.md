@@ -83,3 +83,4 @@ TODO:
   * The `user-mention-me` class isn't being added (`message_list_view.js [340ff]`)
     * it IS being added, then quickly thereafter taken away (you can actually see the green disappear)! See the console debug statements
 * Add feature description to `templates/zerver/features.html (62-63)` (?)
+* Add `@here` option
