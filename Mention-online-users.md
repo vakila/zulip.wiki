@@ -72,8 +72,7 @@ __2015-10-14__
   * [42] Modify `test_begins_typeahead` to account for the new `@online` suggestion (tests now passing)
 * In `echo.js`, `message_list_view.js` (and possibly other places):
   * Added a bunch of `console.log` statements to try to identify where the `<span>` is being deleted
-* In `static/templates/single_message.handlebars`:
-  * Added `"DEFINITELY-CONTENT"` div for debugging this stupid span thing
+
 
 
 TODO:
@@ -82,4 +81,5 @@ TODO:
 * Currently the `@online` mention isn't being wrapped in the `<span class="user-mention" data-user-email="*">` tag that `@all` is
   * The `<span>` is in the `message.content` (`echo.js`), but not getting through to the actual HTML - why?
   * The `user-mention-me` class isn't being added (`message_list_view.js [340ff]`)
+    * it IS being added, then quickly thereafter taken away (you can actually see the green disappear)! See the console debug statements
   
