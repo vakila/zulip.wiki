@@ -85,16 +85,14 @@ __2015-10-14__
     * `static/js/echo.js`: 89, 91, 134, 138, 149
     * `static/js/message_list_view.js` 330, 483
 
-TODO:
-
-* Formal test that push/email notifications aren't being sent to other users?
-
+**TODO:**
 * Currently the `@online` mention isn't being wrapped in the `<span class="user-mention" data-user-email="*">` tag that `@all` is
   * The `<span>` is in the `message.content` (`echo.js`), but not getting through to the actual HTML - why?
   * The `user-mention-me` class isn't being added (`message_list_view.js [340ff]`)
     * it IS being added, then quickly thereafter taken away (you can actually see the green disappear)! See the console debug statements
     * **the problem line is: `row.replaceWith(rendered_msg)` (`message_list_view.js:751`)**
 
+* Formal test that push/email notifications aren't being sent to other users?
 
 * Add feature description to `templates/zerver/features.html (62-63)` (?)
 
