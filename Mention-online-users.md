@@ -72,7 +72,7 @@ __2015-10-14__
 
 TODO:
 
-* Change logic in `process_messaging_event` in `event_queue.py`
+* How can I be sure that push/email notifications aren't being sent to other users?
 * Currently the `@online` mention isn't being wrapped in the `<span class="user-mention" data-user-email="*">` tag that `@all` is
   * The `<span>` is in the `message.content` (`echo.js`), but not getting through to the actual HTML - why?
   * The `user-mention-me` class isn't being added (`message_list_view.js [340ff]`)
