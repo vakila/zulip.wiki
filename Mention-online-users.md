@@ -90,6 +90,7 @@ TODO:
   * The `<span>` is in the `message.content` (`echo.js`), but not getting through to the actual HTML - why?
   * The `user-mention-me` class isn't being added (`message_list_view.js [340ff]`)
     * it IS being added, then quickly thereafter taken away (you can actually see the green disappear)! See the console debug statements
+    * the problem line is: `row.replaceWith(rendered_msg)` (`message_list_view.js:751`)
   * Use breakpoints instead of console prints:
     * `static/js/echo.js`: 89, 91, 134, 138, 149
     * `static/js/message_list_view.js` 330, 483
