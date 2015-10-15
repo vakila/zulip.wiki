@@ -36,6 +36,7 @@
     * `zerver/test_messages.py` > `[438] test_message_mentions`
     * `zerver/tests/frontend/node/echo.js` > `[104] test_marked`, `[176] test_message_flags`
     * `zerver/test_bugdown.py` maybe?
+    * `zerver/fixtures/bugdown-data.json` - this is run by both the frontend and backend, to make sure that they agree
 
 ## Log ##
 
@@ -88,8 +89,13 @@ __2015-10-14__
 
 __2015-10-14__
 * Identified problem case: both `@all` and `@online`
+* Tim solved my double-processing issue by noticing a really stupid problem in my `if`/`else` logic in `bugdown/__init__.py`
 
 **TODO:**
+
+* Add tests to `zerver/fixtures/bugdown-data.json` 
+
+* Change `data-user-email` value to be more informative and to be different for `online` vs. `all` mentions
 
 * **Handle case where both `@all` and `@online` are used**
   * Will require new flag
