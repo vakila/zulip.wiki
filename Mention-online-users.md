@@ -86,6 +86,9 @@ __2015-10-14__
     * `static/js/message_list_view.js` 330, 483
 
 **TODO:**
+
+* **Handle case where both `@all` and `@online` are used**
+
 * Currently the `@online` mention isn't being wrapped in the `<span class="user-mention" data-user-email="*">` tag that `@all` is
   * The `<span>` is in the `message.content` (`echo.js`), but not getting through to the actual HTML - why?
   * The `user-mention-me` class isn't being added (`message_list_view.js [340ff]`)
