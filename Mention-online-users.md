@@ -98,6 +98,9 @@ __2015-10-16__
   * `message_list_view.js` 343
 * In `bugdown/__init__.py`, refactored `handleMatch()` and `find_user_for_mention()` to be a bit less awkward
 * Add tests to `zerver/fixtures/bugdown-data.json` 
+* Have the horrifying realization that I need to completely rethink all of this, because as it stands `@online` does nothing that `@all` doesn't do
+  * If you weren't online when `@online` was sent, and then you come online, you'll see all the `@online` mentions as if they were @-mentions for you
+  * To make it actually relevant, would have to NOT show as an @-mention for people who are not online at the time it is sent, even when they come back online later
 
 
 **TODO:**
