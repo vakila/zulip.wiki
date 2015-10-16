@@ -104,6 +104,7 @@ __2015-10-16__
   * `message_store.js` 
     * 98: `add_message_metadata(message)`
     * 238: `update_messages(events)`
+  * `message_list_view.js` 346: add class `'user-mention-online'` instead of `'user-mention-me'` to online mention `<span>`
     
  
 
@@ -115,9 +116,11 @@ __2015-10-16__
   * To make it actually relevant, would have to NOT show as an @-mention for people who are not online at the time it is sent, even when they come back online later
   * This involves NOT setting the `mentioned` flag
 
-* **Handle case where both `@all` and `@online` are used**
-  * Will require new flag
-
-* Formal test that push/email notifications aren't being sent to other users?
+* Testing
+  * `tests/frontend/node/echo.js` 176: `test_message_flags()`
+    * Test that `@online` (or `@here`) sets `online-mentioned` flag
+    * Test that `@online` does NOT set `mentioned` flag
+    * Test that `@all @online` or `@Person @online` DOES set `mentioned` flag
+  * Formal test that push/email notifications aren't being sent to other users?
 
 * Add feature description to `templates/zerver/features.html (62-63)` (?)
