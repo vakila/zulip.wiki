@@ -119,6 +119,15 @@ __2015-10-16__
 * Clean up `event_queue.py`
 
 * Testing
+  * bugdown test 
+~~~
+    {
+      "name": "user_mention_and_online_mention",
+      "input": "@**Cordelia Lear** brought cookies, get them while you can @**online**",
+      "expected_output": "<p><span class=\"user-mention\" data-user-email=\"cordelia@zulip.com\">@Cordelia Lear</span> brought cookies, get them while you can <span class=\"user-mention\" data-user-email=\"online-users\">@online</span></p>",
+      "bugdown_matches_marked": true
+    }
+~~~
   * `tests/frontend/node/echo.js` 176: `test_message_flags()`
     * Test that `@online` (or `@here`) sets `online-mentioned` flag
     * Test that `@online` does NOT set `mentioned` flag
