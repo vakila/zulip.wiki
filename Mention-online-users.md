@@ -116,6 +116,8 @@ __2015-10-16__
   * To make it actually relevant, would have to NOT show as an @-mention for people who are not online at the time it is sent, even when they come back online later
   * This involves NOT setting the `mentioned` flag
 
+* Clean up `event_queue.py`
+
 * Testing
   * `tests/frontend/node/echo.js` 176: `test_message_flags()`
     * Test that `@online` (or `@here`) sets `online-mentioned` flag
