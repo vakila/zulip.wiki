@@ -92,11 +92,11 @@ __2015-10-15__
 * Tim solved my double-processing issue by noticing a really stupid problem in my `if`/`else` logic in `bugdown/__init__.py`
 
 __2015-10-16__
-* In `bugdown/__init__.py` (`[802] handleMatch()`: 
-  * Made it set user email as `online-users` or `all-users` instead of just `*`
-  * Refactored this and related method `find_user_for_mention()` to be a bit less awkward
-* In `echo.js` 
-  * [75-76, 317-320] incorporated the new fake emails `all-users` and `online-users` from `bugdown/__init__.py`
+* Change user emails to `online-users` or `all-users` instead of just `*`:
+  * `echo.js` 75-76, 317-320
+  * `bugdown/__init__.py` 802
+  * `message_list_view.js` 343
+* In `bugdown/__init__.py`, refactored `handleMatch()` and `find_user_for_mention()` to be a bit less awkward
 * Add tests to `zerver/fixtures/bugdown-data.json` 
 
 
