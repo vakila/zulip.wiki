@@ -96,10 +96,9 @@ __2015-10-16__
   * Made it set user email as `online-users` or `all-users` instead of just `*`
   * Refactored this and related method `find_user_for_mention()` to be a bit less awkward
 * In `echo.js` (317-320): incorporated the new fake emails from `bugdown/__init__.py`
+* Add tests to `zerver/fixtures/bugdown-data.json` 
 
 **TODO:**
-
-* Add tests to `zerver/fixtures/bugdown-data.json` 
 
 * **Handle case where both `@all` and `@online` are used**
   * Will require new flag
