@@ -91,11 +91,14 @@ __2015-10-14__
 * Identified problem case: both `@all` and `@online`
 * Tim solved my double-processing issue by noticing a really stupid problem in my `if`/`else` logic in `bugdown/__init__.py`
 
+__2015-10-14__
+* In `bugdown/__init__.py` (`[802] handleMatch()`: 
+  * Made it set user email as `online-users` or `all-users` instead of just `*`
+  * Refactored this and related method `find_user_for_mention()` to be a bit less awkward
+
 **TODO:**
 
 * Add tests to `zerver/fixtures/bugdown-data.json` 
-
-* Change `data-user-email` value to be more informative and to be different for `online` vs. `all` mentions
 
 * **Handle case where both `@all` and `@online` are used**
   * Will require new flag
