@@ -99,6 +99,8 @@ __2015-10-16__
 * In `bugdown/__init__.py`, refactored `handleMatch()` and `find_user_for_mention()` to be a bit less awkward
 * Add tests to `zerver/fixtures/bugdown-data.json` 
 * Complete rethink
+* Start on the "don't push `mentioned` flag" task
+  * `echo.js` 79: `add_message_flags()` 
 
 
 **TODO:**
