@@ -100,7 +100,12 @@ __2015-10-16__
 * Add tests to `zerver/fixtures/bugdown-data.json` 
 * Complete rethink
 * Start on the "don't push `mentioned` flag" task
-  * `echo.js` 79: `add_message_flags()` 
+  * `echo.js` 79: `add_message_flags(message)` 
+  * `message_store.js` 
+    * 98: `add_message_metadata(message)`
+    * 238: `update_messages(events)`
+    
+ 
 
 
 **TODO:**
