@@ -93,7 +93,7 @@ __2015-10-15__
 
 __2015-10-16__
 * Change user emails to `online-users` or `all-users` instead of just `*`:
-  * `echo.js` 75-76, 317-320
+  * `echo.js` 75-80, 317-320
   * `bugdown/__init__.py` 802
   * `message_list_view.js` 343
 * In `bugdown/__init__.py`, refactored `handleMatch()` and `find_user_for_mention()` to be a bit less awkward
