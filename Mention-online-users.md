@@ -114,6 +114,9 @@ __2015-10-21__
 * `echo.js` `add_message_flags(message)` (83): push `online_mentioned` flag 
 * `message_store.js` (99): set `message.online_mentioned` based on message flags
 * `notifications.js` (357): in `speaking_at_me` function, take `online_mentioned` flag into account
+  * this sets the `message.contains_mention` property
+  * `message.contains_mention` is used by `single_message.handlebars` to include the `mention` class on the message row
+  * in `message_list_view.js` the `mention` class is needed on the message row to add the `'user-mention-online'` class to the mention `<span>`
 
 **TODO:**
 
