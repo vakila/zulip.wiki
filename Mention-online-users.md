@@ -141,6 +141,15 @@ __Testing__
   assert(message.flags.indexOf('read') !== -1);
   assert(message.flags.indexOf('mentioned') === -1);
   assert(message.flags.indexOf('online_mentioned') !== -1);
+
+  input = "testing this @**all** @**online**";
+  message = {subject: "No links here", content: echo.apply_markdown(input), raw_content: input};
+  echo._add_message_flags(message);
+
+  assert.equal(message.flags.length, 3);
+  assert(message.flags.indexOf('read') !== -1);
+  assert(message.flags.indexOf('mentioned') !== -1);
+  assert(message.flags.indexOf('online_mentioned') !== -1);
 ~~~
     
   * New data in `fixtures/bugdown-data.json`
