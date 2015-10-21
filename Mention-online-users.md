@@ -110,6 +110,10 @@ __2015-10-16__
  
 __2015-10-21__
 * New test data from `fixtures/bugdown-data.json` (see below) wasn't working, temporarily took it out
+* `event_queue.py` (616): reset to what it was originally (still some cleaning up to do)
+* `echo.js` `add_message_flags(message)` (83): push `online_mentioned` flag 
+* `message_store.js` (99): set `message.online_mentioned` based on message flags
+* `notifications.js` (357): in `speaking_at_me` function, take `online_mentioned` flag into account
 
 **TODO:**
 
