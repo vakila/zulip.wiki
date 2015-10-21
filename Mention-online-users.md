@@ -132,7 +132,7 @@ __Testing__
   * Test that `@online` does NOT set `mentioned` flag
   * Test that `@all @online` or `@Person @online` DOES set `mentioned` flag
 ~~~
-input = "testing this @**online**";
+  input = "testing this @**online**";
   message = {subject: "No links here", content: echo.apply_markdown(input), raw_content: input};
   echo._add_message_flags(message);
 
