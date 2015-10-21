@@ -124,11 +124,24 @@ __2015-10-21__
 
 * Clean up `event_queue.py`
 
-* Testing
-  * `tests/frontend/node/echo.js` 176: `test_message_flags()`
-    * Test that `@online` (or `@here`) sets `online-mentioned` flag
-    * Test that `@online` does NOT set `mentioned` flag
-    * Test that `@all @online` or `@Person @online` DOES set `mentioned` flag
+* Add feature description to `templates/zerver/features.html (62-63)` (?)
+
+__Testing__
+* `tests/frontend/node/echo.js` 176: `test_message_flags()`
+  * Test that `@online` (or `@here`) sets `online-mentioned` flag
+  * Test that `@online` does NOT set `mentioned` flag
+  * Test that `@all @online` or `@Person @online` DOES set `mentioned` flag
+~~~
+input = "testing this @**online**";
+  message = {subject: "No links here", content: echo.apply_markdown(input), raw_content: input};
+  echo._add_message_flags(message);
+
+  assert.equal(message.flags.length, 2);
+  assert(message.flags.indexOf('read') !== -1);
+  assert(message.flags.indexOf('mentioned') === -1);
+  assert(message.flags.indexOf('online_mentioned') !== -1);
+~~~
+    
   * New data in `fixtures/bugdown-data.json`
 ~~~
     {
@@ -165,4 +178,4 @@ __2015-10-21__
   * Formal test that push/email notifications aren't being sent to other users?
   * Test for correct flags in `test_messages.py`? 
 
-* Add feature description to `templates/zerver/features.html (62-63)` (?)
+
