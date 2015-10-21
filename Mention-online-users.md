@@ -163,5 +163,6 @@ __2015-10-21__
     }
 ~~~
   * Formal test that push/email notifications aren't being sent to other users?
+  * Test for correct flags in `test_messages.py`? 
 
 * Add feature description to `templates/zerver/features.html (62-63)` (?)
