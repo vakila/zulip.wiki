@@ -118,6 +118,11 @@ __2015-10-21__
   * `message.contains_mention` is used by `single_message.handlebars` to include the `mention` class on the message row
   * in `message_list_view.js` the `mention` class is needed on the message row to add the `'user-mention-online'` class to the mention `<span>`
 * Add one flags test to `tests/frontend/node/echo.js` (193)
+* In `event_queue.py` (608):
+~~~
+    if not mentioned and (online_mentioned and not idle):
+        flags.append('mentioned')
+~~~
 
 **TODO:**
 
