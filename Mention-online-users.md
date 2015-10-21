@@ -97,7 +97,8 @@ __2015-10-16__
   * `bugdown/__init__.py` 802
   * `message_list_view.js` 343
 * In `bugdown/__init__.py`, refactored `handleMatch()` and `find_user_for_mention()` to be a bit less awkward
-* Add tests to `zerver/fixtures/bugdown-data.json` 
+* Add tests to `zerver/fixtures/bugdown-data.json`:
+
 * Complete rethink
 * Start on the "don't push `mentioned` flag" task
   * `echo.js` 79: `add_message_flags(message)` 
@@ -107,20 +108,46 @@ __2015-10-16__
   * `message_list_view.js` 346: add class `'user-mention-online'` instead of `'user-mention-me'` to online mention `<span>`
     
  
-
+__2015-10-21__
+* New test data from `fixtures/bugdown-data.json` (see below) wasn't working, temporarily took it out
 
 **TODO:**
 
-* As it stands `@online` does nothing that `@all` doesn't do
-  * If you weren't online when `@online` was sent, and then you come online, you'll see all the `@online` mentions as if they were @-mentions for you
-  * To make it actually relevant, would have to NOT show as an @-mention for people who are not online at the time it is sent, even when they come back online later
-  * This involves NOT setting the `mentioned` flag
+* Verify that flags are working as expected (by hand and with tests, see below)
 
 * Clean up `event_queue.py`
 
 * Testing
-  * bugdown test 
+  * `tests/frontend/node/echo.js` 176: `test_message_flags()`
+    * Test that `@online` (or `@here`) sets `online-mentioned` flag
+    * Test that `@online` does NOT set `mentioned` flag
+    * Test that `@all @online` or `@Person @online` DOES set `mentioned` flag
+  * New data in `fixtures/bugdown-data.json`
 ~~~
+    {
+      "name": "user_mention",
+      "input": "@**Cordelia Lear** I have something to tell you!",
+      "expected_output": "<p><span class=\"user-mention\" data-user-email=\"cordelia@zulip.com\">@Cordelia Lear</span> I have something to tell you!</p>",
+      "bugdown_matches_marked": true
+    },
+    {
+      "name": "wildcard_mention_all_users",
+      "input": "@**everyone** better come to my party",
+      "expected_output": "<p><span class=\"user-mention\" data-user-email=\"all-users\">@everyone</span> better come to my party</p>",
+      "bugdown_matches_marked": true
+    },
+    {
+      "name": "mention_online_users",
+      "input": "@**online** leaving now",
+      "expected_output": "<p><span class=\"user-mention\" data-user-email=\"online-users\">@online</span> leaving now</p>",
+      "bugdown_matches_marked": true
+    },
+    {
+      "name": "wildcard_mention_and_online_mention",
+      "input": "@**here** @**all** important announcement!",
+      "expected_output": "<p><span class=\"user-mention\" data-user-email=\"online-users\">@here</span> <span class=\"user-mention\" data-user-email=\"all-users\">@all</span> important announcement!</p>",
+      "bugdown_matches_marked": true
+    }
     {
       "name": "user_mention_and_online_mention",
       "input": "@**Cordelia Lear** brought cookies, get them while you can @**online**",
@@ -128,10 +155,6 @@ __2015-10-16__
       "bugdown_matches_marked": true
     }
 ~~~
-  * `tests/frontend/node/echo.js` 176: `test_message_flags()`
-    * Test that `@online` (or `@here`) sets `online-mentioned` flag
-    * Test that `@online` does NOT set `mentioned` flag
-    * Test that `@all @online` or `@Person @online` DOES set `mentioned` flag
   * Formal test that push/email notifications aren't being sent to other users?
 
 * Add feature description to `templates/zerver/features.html (62-63)` (?)
