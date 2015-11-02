@@ -5,8 +5,8 @@
 **Use case**: I'm writing a message with markdown elements such as links, emoji, or images, and I want to make sure that they render correctly in the message before posting it. This saves me from needing to go back and edit the message if something renders in an unexpected/unintended way.
 
 ## Questions ##
-* Which files need to be modified? 
-  * to add the toggle link
+* Which files need to be modified/added? 
+  * to add the toggle link: `templates/zerver/compose.html`
   * to do the processing
   * to replace the editing composebox with a preview 
 
@@ -31,6 +31,6 @@ __2015-11-02__
 
 ## TODO ##
 
-* Add link to area under composebox 
+* Add link to area under composebox (in `templates/zerver/compose.html`?)
   * Initial text: "Preview"
   * Toggle text: "Edit"
